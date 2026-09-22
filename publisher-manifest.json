@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "e6d5773f6667c25427bb8834",
+  "owner": "pmgqqfht",
+  "repo": "page-8b17cc3e71630ef95e08490a",
+  "title": "阿伟云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8b17cc3e71630ef95e08490a",
+      "a": "阿伟云",
+      "b": "2027官方最新地址导航",
+      "entity": "阿伟云",
+      "brand": "阿伟云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "963daba405fa5499dd5a410de35e6059222f8eff964b8eb3d53cdeb29fbea883",
+      "content": {
+        "primary_entity": "阿伟云",
+        "keyword1": "阿伟云",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，再导入订阅使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "按设备与流量需求选好套餐，参照客户端文档导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺畅",
+          "AI_DESCRIPTION": "，阿伟云提供基础版、旗舰版和团队版三档套餐，分别对应每月100GB、300GB和1000GB流量，支持3台、5台和20台设备同时在线。旗舰版包含IPLC专线游戏加速优化，团队版提供VIP专属高带宽节点。选择套餐后按设备系统安装对应客户端，导入订阅即可使用。",
+          "AI_FEATURES_INTRO": "从流量、设备数和专线能力三个角度对比套餐。",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB流量、3台设备，适合个人日常浏览与基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月300GB、5台设备，含IPLC专线，适合游戏与高清视频。",
+          "AI_FEATURE_TEXT_3": "团队版每月1000GB、20台设备，配VIP高带宽节点，适合多人协作。",
+          "AI_FEATURE_TITLE_1": "入门流量够用",
+          "AI_FEATURE_TITLE_2": "专线游戏加速",
+          "AI_FEATURE_TITLE_3": "团队高带宽",
+          "AI_GUIDE_INTRO": "从确认需求到客户端配置，三步完成订阅接入。",
+          "AI_GUIDE_TITLE": "使用三步",
+          "AI_HERO_INTRO": "阿伟云提供多档海外加速套餐，按流量与设备数量区分。基础版满足个人日常，旗舰版增加IPLC专线优化，团队版面向多人协作。选定套餐后，在对应设备客户端导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "阿伟云多档套餐按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐按流量区分",
+          "AI_HIGHLIGHT_2": "设备数3至20台可选",
+          "AI_HIGHLIGHT_3": "旗舰版含IPLC专线",
+          "AI_PLANS_INTRO": "基础版¥15/月、旗舰版¥35/月、团队版¥85/月，按年付分别¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量和同时在线设备数，在基础版、旗舰版、团队版之间选定套餐。",
+          "AI_STEP_TEXT_2": "确认设备系统与套餐适配要求，了解客户端支持的平台范围。",
+          "AI_STEP_TEXT_3": "按客户端文档导入订阅配置，完成节点连接与加速设置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "阿伟云套餐导航",
+          "AI_FAQ_ANSWER_1": "不同套餐对同时在线设备数有不同限制：基础版支持 3 台，旗舰版 5 台，团队版 20 台，可按常用设备数量选择。",
+          "AI_FAQ_ANSWER_2": "年付比月付更划算，基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850，相当于节省两个月费用。",
+          "AI_FAQ_ANSWER_3": "阿伟云支持 Clash、Shadowrocket、V2RayN、Sing-box 等主流客户端，可根据设备系统选择对应版本导入订阅。",
+          "AI_FAQ_ANSWER_4": "基础版每月 100GB 流量，旗舰版 300GB，团队版 1000GB。轻度浏览选基础版，追剧或经常看视频可选旗舰版。",
+          "AI_FAQ_ANSWER_5": "旗舰版提供 IPLC 专线游戏加速优化，节点针对游戏延迟和连接稳定性做了调整，适合对游戏体验有要求的用户。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个阿伟云账号能同时登录几台设备？",
+          "AI_FAQ_QUESTION_2": "阿伟云套餐年付和月付有什么区别？",
+          "AI_FAQ_QUESTION_3": "阿伟云支持哪些客户端导入订阅？",
+          "AI_FAQ_QUESTION_4": "日常看视频选哪个套餐比较合适？",
+          "AI_FAQ_QUESTION_5": "旗舰版的 IPLC 专线适合什么场景？",
+          "AI_FAQ_TITLE": "订阅与套餐常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hualala27.cn",
+    "host": "hualala27.cn"
+  },
+  "file_hashes": {
+    "index.html": "3d11cf32cbba85f1e568b562b1abfa69b7f051a46e6fc0e15d3d305452534340",
+    "sitemap.xml": "61a3fff415c055834c4bac85284901e2eb99542f2e83c84f4f4a940e642aca3e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "164dedbd87aa9a5c81232474b1f3cc35250f214252dc51b1af46f58138670489",
+    "robots.txt": "58a3ca343080922fcee979bb72339f7b6185fa6618bec5273aa12afa2b9c1961",
+    "e393b11133fa702e55649dd81cc07234.txt": "5534c631b886b6e9eacf3105ef67a80ab60808b649e4b39157ec2e1107702705"
+  },
+  "revision": "7c18c520602cd1b91cc7f3b5f4c7b18df186a2230bc76fdbdca05c6b3a0c84ef"
+}
